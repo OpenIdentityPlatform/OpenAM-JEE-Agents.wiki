@@ -1,1 +1,1 @@
-.
+* [Build OpenAM-JEE-Agents from source](https://github.com/OpenIdentityPlatform/OpenAM-JEE-Agents/blob/master/README.md#how-to-build)
